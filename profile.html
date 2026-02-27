@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پروفایل کاربر | GuilanGrow</title>
+
+  <!-- استایل‌ها -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/profile.css" />
+</head>
+
+<body data-theme="light">
+
+  <!-- نوار ناوبری -->
+  <header class="site-header">
+    <div class="logo-area">
+      <img src="assets/img/logo.png" class="logo-img" alt="لوگو" />
+      <div class="logo-text">
+        <span class="site-title">GuilanGrow</span>
+        <span class="site-subtitle">محصولات ارگانیک</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">خانه</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <!-- <li><a href="products.html?category=ornamental">گیاهان زینتی</a></li> -->
+        <li><a href="profile.html" class="active">پروفایل</a></li>
+
+        <li>
+          <button class="cart-btn" id="cartBtn">
+            سبد خرید
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <button id="themeToggleBtn" class="theme-toggle-btn">حالت شب</button>
+  </header>
+
+  <!-- بخش پروفایل -->
+  <main class="profile-section section">
+
+    <div class="profile-box">
+
+      <h1>پروفایل کاربری</h1>
+      <p class="profile-subtitle">اطلاعات حساب خود را مشاهده و ویرایش کنید</p>
+
+      <!-- نام -->
+      <label class="profile-label">نام و نام خانوادگی</label>
+      <input type="text" id="profileName" class="profile-input" placeholder="نام شما" />
+
+      <!-- شماره موبایل (غیرقابل ویرایش) -->
+      <label class="profile-label">شماره موبایل</label>
+      <input type="text" id="profilePhone" class="profile-input" disabled />
+
+      <!-- آدرس -->
+      <label class="profile-label">آدرس کامل</label>
+      <textarea id="profileAddress" class="profile-input" placeholder="آدرس دقیق محل سکونت"></textarea>
+
+      <!-- کد پستی -->
+      <label class="profile-label">کد پستی</label>
+      <input type="text" id="profilePostal" class="profile-input" placeholder="مثلاً 1234567890" />
+
+      <!-- نقشه -->
+      <label class="profile-label">موقعیت مکانی (اختیاری)</label>
+      <div class="map-box">
+        <!-- بعداً با API مپ پر می‌کنیم -->
+        <p class="map-placeholder">نقشه در این بخش نمایش داده می‌شود</p>
+      </div>
+
+      <!-- دکمه ذخیره -->
+      <button class="profile-btn" id="saveProfileBtn">
+        ذخیره اطلاعات
+      </button>
+
+      <!-- دکمه خروج -->
+      <button class="logout-btn" id="logoutBtn">
+        خروج از حساب
+      </button>
+
+    </div>
+
+  </main>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <p>© تمامی حقوق برای GuilanGrow محفوظ است.</p>
+  </footer>
+
+  <!-- اسکریپت‌ها -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/user.js"></script>
+  <script src="assets/js/cart.js"></script>
+
+</body>
+</html>

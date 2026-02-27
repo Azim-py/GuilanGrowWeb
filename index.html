@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GuilanGrow | فروش محصولات ارگانیک</title>
+
+        <!-- استایل اصلی -->
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="stylesheet" href="assets/css/navbar.css" />
+        <link rel="stylesheet" href="assets/css/hero.css" />
+    </head>
+
+    <body data-theme="light">
+        <!-- هدر / نوار ناوبری -->
+        <header class="site-header">
+            <div class="logo-area">
+                <img
+                    src="assets/img/logo.png"
+                    alt="لوگوی GuilanGrow"
+                    class="logo-img"
+                />
+                <div class="logo-text">
+                    <span class="site-title">GuilanGrow</span>
+                    <span class="site-subtitle"
+                        >فروش محصولات ارگانیک و طبیعی</span
+                    >
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li>
+                        <form class="nav-search-form">
+                            <input
+                                type="text"
+                                placeholder="جستجوی محصول..."
+                                class="nav-search-input"
+                            />
+                        </form>
+                    </li>
+                    <li><a href="index.html" class="nav-link">خانه</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <!-- <li>
+                        <a href="products.html?category=ornamental"
+                            >گیاهان زینتی</a
+                        >
+                    </li> -->
+                    <li>
+                        <a href="login.html" id="loginLink">ورود / ثبت‌نام</a>
+                    </li>
+                    <!-- دکمه سبد خرید: بعداً با JS فقط در حالت ورود نمایش داده می‌شود -->
+                    <li>
+                        <button
+                            class="cart-btn"
+                            id="cartBtn"
+                            style="display: none"
+                        >
+                            سبد خرید
+                            <span class="cart-badge" id="cartBadge">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- دکمه تغییر تم شب/روز -->
+            <button id="themeToggleBtn" class="theme-toggle-btn">
+                حالت شب
+            </button>
+        </header>
+
+        <!-- بخش هیرو + اسلایدر محصولات -->
+        <main>
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>محصولات ارگانیک، مستقیم از دل طبیعت گیلان</h1>
+                    <p>
+                        عسل طبیعی، عرقیات گیاهی، شیره‌ها، روغن‌های ارگانیک و
+                        گیاهان زینتی؛ همه در یک فروشگاه ساده، شیک و قابل اعتماد.
+                    </p>
+                    <button
+                        class="primary-btn"
+                        onclick="window.location.href = 'products.html'"
+                    >
+                        مشاهده محصولات ما
+                    </button>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="infinite-slider">
+                        <!-- این تصاویر بعداً می‌تونن از محصولات واقعی جایگزین بشن -->
+                        <img src="" class="inf-item" alt="عسل ارگانیک" />
+                        <img src="" class="inf-item" alt="عرقیات گیاهی" />
+                        <img src="" class="inf-item" alt="شیره‌های طبیعی" />
+                        <img src="" class="inf-item" alt="روغن‌های ارگانیک" />
+                        <img src="" class="inf-item" alt="گیاهان زینتی" />
+                        <img src="" class="inf-item" alt="عسل کوهی" />
+                        <img src="" class="inf-item" alt="عرقیات ترکیبی" />
+                    </div>
+                </div>
+            </section>
+
+            <!-- بخش دسته‌بندی‌ها -->
+            <section class="section categories-section">
+                <h2 class="section-title">دسته‌بندی محصولات</h2>
+                <p class="section-subtitle">
+                    محصولات ارگانیک GuilanGrow در چند دسته اصلی قرار می‌گیرند تا
+                    راحت‌تر چیزی که می‌خواهید را پیدا کنید.
+                </p>
+
+                <div class="cards-grid">
+                    <article class="category-card">
+                        <h3>عسل‌های ارگانیک</h3>
+                        <p>
+                            عسل‌های طبیعی از کندوهای محلی، بدون افزودنی و با عطر
+                            و طعم واقعی طبیعت.
+                        </p>
+                        <a href="products.html?category=honey" class="card-link"
+                            >مشاهده عسل‌ها</a
+                        >
+                    </article>
+
+                    <article class="category-card">
+                        <h3>عرقیات گیاهی</h3>
+                        <p>
+                            عرقیات خالص و سنتی از گیاهان دارویی و معطر، مناسب
+                            برای سلامتی و آرامش.
+                        </p>
+                        <a
+                            href="products.html?category=distill"
+                            class="card-link"
+                            >مشاهده عرقیات</a
+                        >
+                    </article>
+
+                    <article class="category-card">
+                        <h3>شیره‌ها و فرآورده‌ها</h3>
+                        <p>
+                            شیره انگور، خرما و سایر فرآورده‌های طبیعی برای
+                            صبحانه و دسرهای سالم.
+                        </p>
+                        <a href="products.html?category=syrup" class="card-link"
+                            >مشاهده شیره‌ها</a
+                        >
+                    </article>
+
+                    <article class="category-card">
+                        <h3>روغن‌های ارگانیک</h3>
+                        <p>
+                            روغن‌های گیاهی باکیفیت برای تغذیه، پوست و مو،
+                            تهیه‌شده از مواد اولیه سالم.
+                        </p>
+                        <a href="products.html?category=oil" class="card-link"
+                            >مشاهده روغن‌ها</a
+                        >
+                    </article>
+
+                    <article class="category-card">
+                        <h3>گیاهان زینتی</h3>
+                        <p>
+                            گیاهان آپارتمانی و زینتی برای آوردن حس سبز و زنده به
+                            خانه و محل کار.
+                        </p>
+                        <a
+                            href="products.html?category=ornamental"
+                            class="card-link"
+                            >مشاهده گیاهان زینتی</a
+                        >
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- فوتر -->
+        <footer class="site-footer">
+            <p>© تمامی حقوق برای GuilanGrow محفوظ است.</p>
+            <p>محصولات ارگانیک، ارسال از گیلان به سراسر ایران.</p>
+        </footer>
+
+        <!-- اسکریپت‌ها -->
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/user.js"></script>
+        <script src="assets/js/cart.js"></script>
+        <script src="https://npmcdn.com/parse/dist/parse.min.js"></script>
+        <script src="assets/js/parse-init.js"></script>
+    </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جزئیات محصول | GuilanGrow</title>
+
+  <!-- استایل‌ها -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/product.css" />
+</head>
+
+<body data-theme="light">
+
+  <!-- نوار ناوبری -->
+  <header class="site-header">
+    <div class="logo-area">
+      <img src="assets/img/logo.png" class="logo-img" alt="لوگو" />
+      <div class="logo-text">
+        <span class="site-title">GuilanGrow</span>
+        <span class="site-subtitle">محصولات ارگانیک</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li>
+          <form class="nav-search-form">
+            <input type="text" placeholder="جستجوی محصول..." class="nav-search-input" />
+          </form>
+        </li>
+        <li><a href="index.html" class="nav-link">خانه</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <!-- <li><a href="products.html?category=ornamental">گیاهان زینتی</a></li> -->
+        <li><a href="login.html" id="loginLink">ورود / ثبت‌نام</a></li>
+
+        <li>
+          <button class="cart-btn" id="cartBtn" style="display:none;">
+            سبد خرید
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <button id="themeToggleBtn" class="theme-toggle-btn">حالت شب</button>
+  </header>
+
+  <!-- بخش اصلی محصول -->
+  <main class="section product-section">
+
+    <div class="product-container">
+
+      <!-- تصویر محصول -->
+      <div class="product-image-box">
+        <img id="productImage" src="assets/img/products/honey-1.jpg" alt="تصویر محصول" class="product-image" />
+      </div>
+
+      <!-- اطلاعات محصول -->
+      <div class="product-info">
+        <h1 id="productTitle">نام محصول</h1>
+
+        <p id="productPrice" class="product-price">— تومان</p>
+
+        <p id="productDescription" class="product-description">
+          توضیحات محصول در این بخش نمایش داده می‌شود. این متن بعداً با اطلاعات واقعی از Back4App جایگزین خواهد شد.
+        </p>
+
+        <button class="add-to-cart-btn" id="addToCartBtn">
+          افزودن به سبد خرید
+        </button>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <p>© تمامی حقوق برای GuilanGrow محفوظ است.</p>
+  </footer>
+
+  <!-- اسکریپت‌ها -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/user.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/products.js"></script>
+
+</body>
+</html>

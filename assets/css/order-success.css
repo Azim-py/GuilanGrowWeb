@@ -1,0 +1,130 @@
+/* ----------------------------------------------------
+   فایل: order-success.css
+   توضیح: استایل صفحه موفقیت سفارش
+   شامل پیام موفقیت، شماره سفارش، دکمه‌ها و نسخه موبایل
+---------------------------------------------------- */
+
+
+/* ----------------------------------------------------
+   1) ساختار کلی صفحه
+---------------------------------------------------- */
+.success-section {
+    padding: 3rem 5vw;
+    display: flex;
+    justify-content: center;
+}
+
+.success-box {
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.05);
+}
+
+
+/* ----------------------------------------------------
+   2) آیکون موفقیت
+---------------------------------------------------- */
+.success-icon {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+}
+
+
+/* ----------------------------------------------------
+   3) عنوان و متن موفقیت
+---------------------------------------------------- */
+.success-box h1 {
+    font-size: 1.6rem;
+    margin-bottom: .7rem;
+}
+
+.success-text {
+    color: var(--text-muted);
+    font-size: .95rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------------------
+   4) شماره سفارش
+---------------------------------------------------- */
+.success-order-id {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.success-order-id span {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+
+/* ----------------------------------------------------
+   5) دکمه‌های بازگشت
+---------------------------------------------------- */
+.success-btn {
+    width: 100%;
+    background-color: var(--accent);
+    color: white;
+    padding: .9rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: .2s;
+}
+
+.success-btn:hover {
+    background-color: #2f8f3d;
+}
+
+/* دکمه دوم (outline) */
+.success-btn-outline {
+    width: 100%;
+    background-color: transparent;
+    color: var(--accent);
+    padding: .9rem;
+    border-radius: 12px;
+    border: 2px solid var(--accent);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: .2s;
+}
+
+.success-btn-outline:hover {
+    background-color: var(--accent-soft);
+}
+
+
+/* ----------------------------------------------------
+   6) نسخه موبایل
+---------------------------------------------------- */
+@media (max-width: 900px) {
+
+    .success-box {
+        padding: 1.5rem;
+    }
+
+    .success-box h1 {
+        font-size: 1.4rem;
+    }
+
+    .success-text {
+        font-size: .9rem;
+    }
+
+    .success-btn,
+    .success-btn-outline {
+        padding: .75rem;
+        font-size: .95rem;
+    }
+}

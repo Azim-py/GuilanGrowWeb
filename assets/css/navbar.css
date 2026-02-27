@@ -1,0 +1,189 @@
+/* ----------------------------------------------------
+   فایل: navbar.css
+   توضیح: استایل نوار ناوبری (Navbar) + نسخه موبایل
+---------------------------------------------------- */
+
+
+/* ----------------------------------------------------
+   1) ساختار کلی هدر
+---------------------------------------------------- */
+.site-header {
+    width: 100%;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: .8rem 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky; /* هدر همیشه بالای صفحه می‌ماند */
+    top: 0;
+    z-index: 999;
+}
+
+
+/* ----------------------------------------------------
+   2) لوگو + متن
+---------------------------------------------------- */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+}
+
+.logo-img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo-text .site-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.logo-text .site-subtitle {
+    font-size: .75rem;
+    color: var(--text-muted);
+}
+
+
+/* ----------------------------------------------------
+   3) منوی اصلی (نسخه دسکتاپ)
+---------------------------------------------------- */
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    list-style: none;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: .95rem;
+    transition: .2s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--accent);
+}
+
+
+/* ----------------------------------------------------
+   4) فرم جستجو
+---------------------------------------------------- */
+.nav-search-form {
+    display: flex;
+}
+
+.nav-search-input {
+    padding: .45rem .8rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background-color: var(--bg);
+    color: var(--text);
+    width: 160px;
+    transition: .2s;
+}
+
+.nav-search-input:focus {
+    border-color: var(--accent);
+    outline: none;
+}
+
+
+/* ----------------------------------------------------
+   5) دکمه سبد خرید
+---------------------------------------------------- */
+.cart-btn {
+    background-color: var(--accent);
+    color: white;
+    padding: .45rem .9rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: .85rem;
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    transition: .2s;
+}
+
+.cart-btn:hover {
+    background-color: #2f8f3d;
+}
+
+.cart-badge {
+    background-color: white;
+    color: var(--accent);
+    padding: 0 .4rem;
+    border-radius: 6px;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+
+/* ----------------------------------------------------
+   6) دکمه حالت شب/روز
+---------------------------------------------------- */
+.theme-toggle-btn {
+    /* background-color: var(--surface); */
+    border: 1px solid var(--border);
+    padding: .45rem .9rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: .85rem;
+    transition: .2s;
+}
+
+.theme-toggle-btn:hover {
+    background-color: var(--accent-soft);
+}
+
+
+/* ----------------------------------------------------
+   7) نسخه موبایل
+---------------------------------------------------- */
+@media (max-width: 900px) {
+
+    /* هدر جمع‌تر می‌شود */
+    .site-header {
+        padding: .8rem 4vw;
+    }
+
+    /* مخفی کردن منوی افقی */
+    .main-nav ul {
+        display: none;
+    }
+
+    /* دکمه منوی موبایل */
+    .mobile-menu-btn {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 1.6rem;
+        cursor: pointer;
+        color: var(--text);
+    }
+
+    /* منوی موبایل باز شده */
+    .mobile-nav-open .main-nav ul {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        background-color: var(--surface);
+        padding: 1rem 0;
+        border-top: 1px solid var(--border);
+        gap: 1rem;
+        z-index: 999;
+    }
+
+    /* جستجو در موبایل */
+    .nav-search-input {
+        width: 100%;
+    }
+}

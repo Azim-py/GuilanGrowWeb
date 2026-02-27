@@ -1,0 +1,165 @@
+/* ----------------------------------------------------
+   فایل: style.css
+   توضیح: استایل پایهٔ کل سایت GuilanGrow
+   شامل رنگ‌ها، تم روشن/تاریک، فونت، ریست، ساختار کلی
+---------------------------------------------------- */
+
+
+/* ----------------------------------------------------
+   1) ریست اولیه برای هماهنگی مرورگرها
+---------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ----------------------------------------------------
+   2) فونت و تنظیمات کلی بدنه
+---------------------------------------------------- */
+body {
+    font-family: "IRANSans", system-ui, sans-serif;
+    line-height: 1.7;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color .25s ease, color .25s ease;
+    direction: rtl;
+}
+
+
+/* ----------------------------------------------------
+   3) تعریف رنگ‌ها برای تم روشن
+---------------------------------------------------- */
+:root {
+    --bg: #f7f9f4;              /* پس‌زمینه روشن با حس ارگانیک */
+    --surface: #ffffff;         /* سطح کارت‌ها */
+    --text: #1a1a1a;            /* متن اصلی */
+    --text-muted: #6b6b6b;      /* متن کم‌رنگ */
+    --accent: #3fae4d;          /* سبز ارگانیک */
+    --accent-soft: #d9f5df;     /* سبز ملایم */
+    --border: #e5e5e5;          /* خط‌های جداکننده */
+}
+
+
+/* ----------------------------------------------------
+   4) تم تاریک (Dark Mode)
+---------------------------------------------------- */
+body[data-theme="dark"] {
+    --bg: #0f1410;
+    --surface: #1a1f1a;
+    --text: #e8e8e8;
+    --text-muted: #9ca3af;
+    --accent: #4ade80;
+    --accent-soft: #064e3b;
+    --border: #2a2a2a;
+}
+
+
+/* ----------------------------------------------------
+   5) کلاس‌های عمومی
+---------------------------------------------------- */
+
+/* فاصله استاندارد بخش‌ها */
+.section {
+    padding: 3rem 5vw;
+}
+
+/* عنوان بخش */
+.section-title {
+    font-size: 1.6rem;
+    margin-bottom: .5rem;
+}
+
+/* زیرعنوان */
+.section-subtitle {
+    font-size: .95rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+}
+
+/* دکمه اصلی */
+.primary-btn {
+    background-color: var(--accent);
+    color: white;
+    padding: .8rem 1.6rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: .95rem;
+    transition: .2s;
+}
+
+.primary-btn:hover {
+    background-color: #2f8f3d;
+}
+
+
+/* ----------------------------------------------------
+   6) کارت‌های عمومی (مثل دسته‌بندی‌ها)
+---------------------------------------------------- */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+}
+
+.category-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 1.3rem;
+    border-radius: 1rem;
+    transition: .25s;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.1);
+}
+
+.category-card h3 {
+    margin-bottom: .5rem;
+}
+
+.category-card p {
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin-bottom: .8rem;
+}
+
+.card-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ----------------------------------------------------
+   7) فوتر
+---------------------------------------------------- */
+.site-footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: .85rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+}
+
+
+/* ----------------------------------------------------
+   8) ریسپانسیو برای موبایل
+---------------------------------------------------- */
+@media (max-width: 900px) {
+    .section {
+        padding: 2rem 4vw;
+    }
+
+    .section-title {
+        font-size: 1.3rem;
+    }
+}

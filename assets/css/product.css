@@ -1,0 +1,107 @@
+/* ----------------------------------------------------
+   فایل: product.css
+   توضیح: استایل صفحه جزئیات محصول
+   شامل تصویر بزرگ، توضیحات، قیمت، دکمه افزودن به سبد خرید
+---------------------------------------------------- */
+
+
+/* ----------------------------------------------------
+   1) ساختار کلی صفحه محصول
+---------------------------------------------------- */
+.product-section {
+    padding: 3rem 5vw;
+}
+
+.product-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 2.5rem;
+}
+
+
+/* ----------------------------------------------------
+   2) تصویر بزرگ محصول
+---------------------------------------------------- */
+.product-image-box {
+    flex: 1;
+    max-width: 450px;
+}
+
+.product-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+}
+
+
+/* ----------------------------------------------------
+   3) اطلاعات محصول (نام، قیمت، توضیحات)
+---------------------------------------------------- */
+.product-info {
+    flex: 1;
+}
+
+.product-info h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.product-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+}
+
+.product-description {
+    font-size: .95rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+
+/* ----------------------------------------------------
+   4) دکمه افزودن به سبد خرید
+---------------------------------------------------- */
+.add-to-cart-btn {
+    background-color: var(--accent);
+    color: white;
+    padding: .8rem 1.6rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: .2s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #2f8f3d;
+}
+
+
+/* ----------------------------------------------------
+   5) نسخه موبایل
+---------------------------------------------------- */
+@media (max-width: 900px) {
+
+    /* صفحه عمودی می‌شود */
+    .product-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .product-info h1 {
+        font-size: 1.5rem;
+    }
+
+    .product-description {
+        font-size: .9rem;
+    }
+}

@@ -1,0 +1,134 @@
+/* ----------------------------------------------------
+   فایل: auth.css
+   توضیح: استایل صفحات ورود و ثبت‌نام
+   شامل فرم‌ها، دکمه‌ها، ورودی‌ها و نسخه موبایل
+---------------------------------------------------- */
+
+
+/* ----------------------------------------------------
+   1) ساختار کلی بخش احراز هویت
+---------------------------------------------------- */
+.auth-section {
+    padding: 3rem 5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,.05);
+}
+
+
+/* ----------------------------------------------------
+   2) عنوان‌ها و متن‌های توضیحی
+---------------------------------------------------- */
+.auth-box h1 {
+    font-size: 1.6rem;
+    margin-bottom: .5rem;
+    text-align: center;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin-bottom: 1.8rem;
+}
+
+
+/* ----------------------------------------------------
+   3) لیبل‌ها و ورودی‌ها
+---------------------------------------------------- */
+.auth-label {
+    display: block;
+    margin-bottom: .3rem;
+    font-size: .9rem;
+}
+
+.auth-input {
+    width: 100%;
+    padding: .75rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background-color: var(--bg);
+    color: var(--text);
+    margin-bottom: 1.2rem;
+    transition: .2s;
+}
+
+.auth-input:focus {
+    border-color: var(--accent);
+    outline: none;
+}
+
+
+/* ----------------------------------------------------
+   4) دکمه‌های ورود و ثبت‌نام
+---------------------------------------------------- */
+.auth-btn {
+    width: 100%;
+    background-color: var(--accent);
+    color: white;
+    padding: .8rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: .2s;
+}
+
+.auth-btn:hover {
+    background-color: #2f8f3d;
+}
+
+
+/* ----------------------------------------------------
+   5) متن پایین فرم (لینک ورود/ثبت‌نام)
+---------------------------------------------------- */
+.auth-footer-text {
+    text-align: center;
+    font-size: .9rem;
+    color: var(--text-muted);
+}
+
+.auth-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ----------------------------------------------------
+   6) نسخه موبایل
+---------------------------------------------------- */
+@media (max-width: 900px) {
+
+    .auth-box {
+        padding: 1.5rem;
+    }
+
+    .auth-box h1 {
+        font-size: 1.4rem;
+    }
+
+    .auth-input {
+        padding: .65rem;
+    }
+
+    .auth-btn {
+        padding: .7rem;
+        font-size: .95rem;
+    }
+}

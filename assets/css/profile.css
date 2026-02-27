@@ -1,0 +1,160 @@
+/* ----------------------------------------------------
+   فایل: profile.css
+   توضیح: استایل صفحه پروفایل کاربر
+   شامل فیلدها، باکس نقشه، دکمه ذخیره و خروج
+---------------------------------------------------- */
+
+
+/* ----------------------------------------------------
+   1) ساختار کلی صفحه پروفایل
+---------------------------------------------------- */
+.profile-section {
+    padding: 3rem 5vw;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-box {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,.05);
+}
+
+
+/* ----------------------------------------------------
+   2) عنوان‌ها و توضیحات
+---------------------------------------------------- */
+.profile-box h1 {
+    font-size: 1.7rem;
+    margin-bottom: .5rem;
+    text-align: center;
+}
+
+.profile-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin-bottom: 2rem;
+}
+
+
+/* ----------------------------------------------------
+   3) لیبل‌ها و ورودی‌ها
+---------------------------------------------------- */
+.profile-label {
+    display: block;
+    margin-bottom: .3rem;
+    font-size: .9rem;
+}
+
+.profile-input {
+    width: 100%;
+    padding: .75rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background-color: var(--bg);
+    color: var(--text);
+    margin-bottom: 1.2rem;
+    transition: .2s;
+}
+
+.profile-input:focus {
+    border-color: var(--accent);
+    outline: none;
+}
+
+.profile-input[disabled] {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+
+/* ----------------------------------------------------
+   4) باکس نقشه
+---------------------------------------------------- */
+.map-box {
+    width: 100%;
+    height: 220px;
+    background-color: var(--bg);
+    border: 1px dashed var(--border);
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.map-placeholder {
+    color: var(--text-muted);
+    font-size: .9rem;
+}
+
+
+/* ----------------------------------------------------
+   5) دکمه ذخیره اطلاعات
+---------------------------------------------------- */
+.profile-btn {
+    width: 100%;
+    background-color: var(--accent);
+    color: white;
+    padding: .9rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: .2s;
+}
+
+.profile-btn:hover {
+    background-color: #2f8f3d;
+}
+
+
+/* ----------------------------------------------------
+   6) دکمه خروج از حساب
+---------------------------------------------------- */
+.logout-btn {
+    width: 100%;
+    background-color: #ff4d4d;
+    color: white;
+    padding: .9rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: .2s;
+}
+
+.logout-btn:hover {
+    background-color: #d93636;
+}
+
+
+/* ----------------------------------------------------
+   7) نسخه موبایل
+---------------------------------------------------- */
+@media (max-width: 900px) {
+
+    .profile-box {
+        padding: 1.5rem;
+    }
+
+    .profile-box h1 {
+        font-size: 1.5rem;
+    }
+
+    .profile-input {
+        padding: .65rem;
+    }
+
+    .profile-btn,
+    .logout-btn {
+        padding: .75rem;
+        font-size: .95rem;
+    }
+}

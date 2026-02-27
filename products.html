@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محصولات | GuilanGrow</title>
+
+  <!-- استایل‌ها -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/products.css" />
+</head>
+
+<body data-theme="light">
+
+  <!-- نوار ناوبری -->
+  <header class="site-header">
+    <div class="logo-area">
+      <img src="assets/img/logo.png" class="logo-img" alt="لوگو" />
+      <div class="logo-text">
+        <span class="site-title">GuilanGrow</span>
+        <span class="site-subtitle">محصولات ارگانیک</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li>
+          <form class="nav-search-form">
+            <input type="text" placeholder="جستجوی محصول..." class="nav-search-input" id="searchInput" />
+          </form>
+        </li>
+        <li><a href="index.html" class="nav-link">خانه</a></li>
+        <li><a href="products.html" class="active">محصولات</a></li>
+        <!-- <li><a href="products.html?category=ornamental">گیاهان زینتی</a></li> -->
+        <li><a href="login.html" id="loginLink">ورود / ثبت‌نام</a></li>
+
+        <li>
+          <button class="cart-btn" id="cartBtn" style="display:none;">
+            سبد خرید
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <button id="themeToggleBtn" class="theme-toggle-btn">حالت شب</button>
+  </header>
+
+  <!-- بخش عنوان -->
+  <section class="section products-header">
+    <h1>لیست محصولات</h1>
+    <p>تمام محصولات ارگانیک GuilanGrow در این بخش قابل مشاهده هستند.</p>
+
+    <!-- فیلتر دسته‌بندی -->
+    <div class="category-filter">
+      <button class="filter-btn" data-category="all">همه</button>
+      <button class="filter-btn" data-category="honey">عسل</button>
+      <button class="filter-btn" data-category="distill">عرقیات</button>
+      <button class="filter-btn" data-category="syrup">شیره‌ها</button>
+      <button class="filter-btn" data-category="oil">روغن‌ها</button>
+      <button class="filter-btn" data-category="ornamental">گیاهان زینتی</button>
+    </div>
+  </section>
+
+  <!-- گرید محصولات -->
+  <section class="section">
+    <div class="products-grid" id="productsGrid">
+      <!-- محصولات با JS از Back4App لود می‌شوند -->
+      <!-- نمونه استاتیک برای نمایش قالب: -->
+
+      <article class="product-card">
+        <img src="assets/img/products/honey-1.jpg" class="product-img" alt="عسل طبیعی" />
+        <h3>عسل طبیعی گیلان</h3>
+        <p class="product-price">۳۲۰٬۰۰۰ تومان</p>
+        <button class="product-btn" onclick="window.location.href='product.html?id=1'">
+          مشاهده محصول
+        </button>
+      </article>
+
+      <article class="product-card">
+        <img src="assets/img/products/oil-1.jpg" class="product-img" alt="روغن ارگانیک" />
+        <h3>روغن کنجد ارگانیک</h3>
+        <p class="product-price">۲۴۰٬۰۰۰ تومان</p>
+        <button class="product-btn" onclick="window.location.href='product.html?id=2'">
+          مشاهده محصول
+        </button>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <p>© تمامی حقوق برای GuilanGrow محفوظ است.</p>
+  </footer>
+
+  <!-- اسکریپت‌ها -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/user.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+
+</body>
+</html>

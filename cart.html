@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سبد خرید | GuilanGrow</title>
+
+  <!-- استایل‌ها -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/cart.css" />
+</head>
+
+<body data-theme="light">
+
+  <!-- نوار ناوبری -->
+  <header class="site-header">
+    <div class="logo-area">
+      <img src="assets/img/logo.png" class="logo-img" alt="لوگو" />
+      <div class="logo-text">
+        <span class="site-title">GuilanGrow</span>
+        <span class="site-subtitle">محصولات ارگانیک</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">خانه</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <!-- <li><a href="products.html?category=ornamental">گیاهان زینتی</a></li> -->
+        <li><a href="profile.html">پروفایل</a></li>
+
+        <li>
+          <button class="cart-btn active" id="cartBtn">
+            سبد خرید
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <button id="themeToggleBtn" class="theme-toggle-btn">حالت شب</button>
+  </header>
+
+  <!-- بخش سبد خرید -->
+  <main class="cart-section section">
+
+    <h1>سبد خرید</h1>
+    <p class="cart-subtitle">محصولات انتخاب‌شده شما در این بخش نمایش داده می‌شوند</p>
+
+    <!-- لیست محصولات -->
+    <div class="cart-items" id="cartItems">
+      <!-- نمونه استاتیک (بعداً با JS جایگزین می‌شود) -->
+      <div class="cart-item">
+        <img src="assets/img/products/honey-1.jpg" class="cart-item-img" alt="عسل" />
+
+        <div class="cart-item-info">
+          <h3>عسل طبیعی گیلان</h3>
+          <p class="cart-item-price">۳۲۰٬۰۰۰ تومان</p>
+
+          <div class="cart-qty">
+            <button class="qty-btn">-</button>
+            <span class="qty-number">1</span>
+            <button class="qty-btn">+</button>
+          </div>
+        </div>
+
+        <button class="remove-item-btn">حذف</button>
+      </div>
+    </div>
+
+    <!-- جمع کل -->
+    <div class="cart-total-box">
+      <p>جمع کل:</p>
+      <p id="cartTotal" class="cart-total-price">۰ تومان</p>
+    </div>
+
+    <!-- اطلاعات کاربر -->
+    <div class="cart-user-info">
+
+      <h2>اطلاعات ارسال</h2>
+
+      <label class="cart-label">نام و نام خانوادگی</label>
+      <input type="text" id="cartUserName" class="cart-input" disabled />
+
+      <label class="cart-label">شماره موبایل</label>
+      <input type="text" id="cartUserPhone" class="cart-input" disabled />
+
+      <label class="cart-label">آدرس کامل</label>
+      <textarea id="cartAddress" class="cart-input" placeholder="آدرس دقیق محل سکونت"></textarea>
+
+      <label class="cart-label">کد پستی</label>
+      <input type="text" id="cartPostal" class="cart-input" placeholder="مثلاً 1234567890" />
+
+      <label class="cart-label">موقعیت مکانی (اختیاری)</label>
+      <div class="map-box">
+        <p class="map-placeholder">نقشه در این بخش نمایش داده می‌شود</p>
+      </div>
+
+    </div>
+
+    <!-- دکمه پرداخت -->
+    <button class="pay-btn" id="payBtn">
+      پرداخت و ثبت سفارش
+    </button>
+
+  </main>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <p>© تمامی حقوق برای GuilanGrow محفوظ است.</p>
+  </footer>
+
+  <!-- اسکریپت‌ها -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/user.js"></script>
+
+</body>
+</html>
